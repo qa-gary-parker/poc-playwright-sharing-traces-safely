@@ -1,0 +1,9 @@
+
+Running 4 tests using 1 worker
+
+  ✓  1 [setup] › tests/auth.setup.ts:3:1 › sign in (369ms)
+  ✓  2 [chromium] › tests/account.spec.ts:3:1 › shows the plan (139ms)
+  ✓  3 [chromium] › tests/account.spec.ts:8:1 › shows the API key (100ms)
+  ✓  4 [chromium] › tests/account.spec.ts:13:1 › loads the account page with a HAR recording (103ms)
+
+  4 passed (1.7s)

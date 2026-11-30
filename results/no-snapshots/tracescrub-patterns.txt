@@ -1,0 +1,35 @@
+./work/no-snapshots/scrub-patterns/test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/account.har
+  $.log.entries[0].request.cookies[0].value  cookie  ses****** (19 chars)
+  $.log.entries[0].request.headers[4].value  cookie  ses****** (19 chars)
+  $.log.entries[1].request.cookies[0].value  cookie  ses****** (19 chars)
+  $.log.entries[1].request.headers[4].value  cookie  ses****** (19 chars)
+  $.log.entries[2].request.cookies[0].value  cookie  ses****** (19 chars)
+  $.log.entries[2].request.headers[4].value  cookie  ses****** (19 chars)
+  $.log.entries[2].request.headers[11].value  authorization  tok****** (18 chars)
+  $.log.entries[2].response.content.text  sensitive-key  pk_****** (22 chars)
+
+./work/no-snapshots/scrub-patterns/test-results/auth.setup.ts-sign-in-setup/trace.zip
+  test.trace line 20 $.title  password-fill  cor****** (18 chars)
+  test.trace line 20 $.params.value  password-fill  cor****** (18 chars)
+  1-trace.trace line 16 $.params.value  password-fill  cor****** (18 chars)
+  1-trace.trace line 19 $.message  password-fill  cor****** (18 chars)
+  1-trace.trace line 46 $.result.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.trace line 46 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
+
+./work/no-snapshots/scrub-patterns/playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip
+  test.trace line 20 $.title  password-fill  cor****** (18 chars)
+  test.trace line 20 $.params.value  password-fill  cor****** (18 chars)
+  1-trace.trace line 16 $.params.value  password-fill  cor****** (18 chars)
+  1-trace.trace line 19 $.message  password-fill  cor****** (18 chars)
+  1-trace.trace line 46 $.result.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.trace line 46 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
+
+./work/no-snapshots/scrub-patterns/playwright-report/index.html
+  <embedded report>!17e3fe6f4d9d8bd79c6b.json $.tests[0].results[0].steps[3].title  password-fill  cor****** (18 chars)
+
+./work/no-snapshots/scrub-patterns/playwright/.auth/user.json
+  $.cookies[0].value  cookie  ses****** (19 chars)
+  $.origins[0].localStorage[0].value  local-storage  tok****** (18 chars)
+
+Scrubbed 23 secret(s) in 5 of 12 file(s). (cookie: 9, password-fill: 9, sensitive-key: 3, authorization: 1, local-storage: 1)
+Output: ./work/no-snapshots/scrub-patterns

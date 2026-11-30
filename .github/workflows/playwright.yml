@@ -1,0 +1,35 @@
+name: Playwright Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  playwright-tests:
+    runs-on: ubuntu-latest
+    env:
+      # fake demo values; in your repo these come from ${{ secrets.* }}
+      DEMO_PASSWORD: correct-horse-7319
+      DEMO_SESSION: sess_4f9c2a71d8e0b6
+      DEMO_API_TOKEN: tok_8d1e5b2c9a7f43
+      DEMO_API_KEY: pk_demo_3b7e91c4a2d8f0
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+      - name: Scrub secrets from the report
+        if: ${{ !cancelled() }}
+        run: |
+          npx tracescrub scrub playwright-report --in-place --env DEMO_PASSWORD,DEMO_SESSION,DEMO_API_TOKEN,DEMO_API_KEY
+          npx tracescrub check playwright-report --env DEMO_PASSWORD,DEMO_SESSION,DEMO_API_TOKEN,DEMO_API_KEY
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Account</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Account</h1>
+    <p>Signed in as <strong id="name">...</strong>, plan <span id="plan">...</span></p>
+    <section aria-labelledby="dev">
+      <h2 id="dev">Developer settings</h2>
+      <p>API key: <code id="api-key">...</code></p>
+    </section>
+  </main>
+  <script>
+    (async () => {
+      const res = await fetch('/api/me', { headers: { authorization: `Bearer ${localStorage.getItem('accessToken')}` } });
+      if (!res.ok) return (location.href = '/');
+      const me = await res.json();
+      document.getElementById('name').textContent = me.name;
+      document.getElementById('plan').textContent = me.plan;
+      document.getElementById('api-key').textContent = me.apiKey;
+    })();
+  </script>
+</body>
+</html>

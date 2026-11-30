@@ -1,0 +1,140 @@
+{
+  "patterns": [
+    {
+      "trace": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 10
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 10
+      }
+    },
+    {
+      "trace": "test-results/account-shows-the-API-key-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 14
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 14
+      }
+    },
+    {
+      "trace": "test-results/account-shows-the-plan-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 16
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 16
+      }
+    },
+    {
+      "trace": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 19
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 19
+      }
+    }
+  ],
+  "no-propagate": [
+    {
+      "trace": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 10
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 10
+      }
+    },
+    {
+      "trace": "test-results/account-shows-the-API-key-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 14
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 14
+      }
+    },
+    {
+      "trace": "test-results/account-shows-the-plan-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 16
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 16
+      }
+    },
+    {
+      "trace": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 19
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 19
+      }
+    }
+  ],
+  "env": [
+    {
+      "trace": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 10
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 10
+      }
+    },
+    {
+      "trace": "test-results/account-shows-the-API-key-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 14
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 14
+      }
+    },
+    {
+      "trace": "test-results/account-shows-the-plan-chromium/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 16
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 16
+      }
+    },
+    {
+      "trace": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+      "scrubbed": {
+        "exitCode": 0,
+        "actions": 19
+      },
+      "raw": {
+        "exitCode": 0,
+        "actions": 19
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "poc-playwright-sharing-traces-safely",
+  "version": "1.0.0",
+  "description": "What a Playwright trace, HTML report, HAR and storageState file hold, and what tracescrub removes before you share them",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "measure": "node scripts/measure.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "pw-tracescrub": "0.1.1"
+  }
+}

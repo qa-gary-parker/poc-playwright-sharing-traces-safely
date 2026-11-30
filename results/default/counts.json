@@ -1,0 +1,547 @@
+{
+  "raw": {
+    "byType": {
+      "storageState": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 1,
+        "DEMO_API_TOKEN": 1,
+        "DEMO_API_KEY": 0
+      },
+      "htmlReport": {
+        "files": 24,
+        "images": 15,
+        "DEMO_PASSWORD": 8,
+        "DEMO_SESSION": 27,
+        "DEMO_API_TOKEN": 6,
+        "DEMO_API_KEY": 8
+      },
+      "other": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "har": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 6,
+        "DEMO_API_TOKEN": 1,
+        "DEMO_API_KEY": 1
+      },
+      "trace": {
+        "files": 4,
+        "images": 15,
+        "DEMO_PASSWORD": 7,
+        "DEMO_SESSION": 27,
+        "DEMO_API_TOKEN": 6,
+        "DEMO_API_KEY": 8
+      }
+    },
+    "where": [
+      {
+        "file": "playwright/.auth/user.json",
+        "entry": "",
+        "secret": "DEMO_SESSION",
+        "count": 1
+      },
+      {
+        "file": "playwright/.auth/user.json",
+        "entry": "",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/4a536e4470ab4ec5f824fc16b850a8511d74eb1a.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/4a536e4470ab4ec5f824fc16b850a8511d74eb1a.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "playwright-report/data/4a536e4470ab4ec5f824fc16b850a8511d74eb1a.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/4a536e4470ab4ec5f824fc16b850a8511d74eb1a.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/59e8a9d417899dc3f026a47cffdc1307c7c7cb6c.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/59e8a9d417899dc3f026a47cffdc1307c7c7cb6c.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "playwright-report/data/59e8a9d417899dc3f026a47cffdc1307c7c7cb6c.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/59e8a9d417899dc3f026a47cffdc1307c7c7cb6c.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "test.trace",
+        "secret": "DEMO_PASSWORD",
+        "count": 2
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_PASSWORD",
+        "count": 4
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_SESSION",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 8
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "resources/6afa0923212017e2040eb6c7c6baadfb4f738f5d.json",
+        "secret": "DEMO_PASSWORD",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/ceb9a15eb965dc2930f49db6cfe679580e35a4e8.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/ceb9a15eb965dc2930f49db6cfe679580e35a4e8.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "playwright-report/data/ceb9a15eb965dc2930f49db6cfe679580e35a4e8.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/ceb9a15eb965dc2930f49db6cfe679580e35a4e8.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/index.html",
+        "entry": "index.html#17e3fe6f4d9d8bd79c6b.json",
+        "secret": "DEMO_PASSWORD",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/account.har",
+        "entry": "",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/account.har",
+        "entry": "",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/account.har",
+        "entry": "",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-API-key-chromium/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-API-key-chromium/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "test-results/account-shows-the-API-key-chromium/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-API-key-chromium/trace.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-plan-chromium/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-plan-chromium/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 6
+      },
+      {
+        "file": "test-results/account-shows-the-plan-chromium/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-plan-chromium/trace.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "test.trace",
+        "secret": "DEMO_PASSWORD",
+        "count": 2
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_PASSWORD",
+        "count": 4
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_SESSION",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_SESSION",
+        "count": 8
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.network",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "resources/6afa0923212017e2040eb6c7c6baadfb4f738f5d.json",
+        "secret": "DEMO_PASSWORD",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json",
+        "secret": "DEMO_API_TOKEN",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      }
+    ]
+  },
+  "patterns": {
+    "exitCode": 0,
+    "byType": {
+      "storageState": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "htmlReport": {
+        "files": 24,
+        "images": 15,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "other": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "har": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "trace": {
+        "files": 4,
+        "images": 15,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      }
+    },
+    "where": []
+  },
+  "no-propagate": {
+    "exitCode": 0,
+    "byType": {
+      "storageState": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "htmlReport": {
+        "files": 24,
+        "images": 15,
+        "DEMO_PASSWORD": 1,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 4
+      },
+      "other": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "har": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "trace": {
+        "files": 4,
+        "images": 15,
+        "DEMO_PASSWORD": 1,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 4
+      }
+    },
+    "where": [
+      {
+        "file": "playwright-report/data/4a536e4470ab4ec5f824fc16b850a8511d74eb1a.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/59e8a9d417899dc3f026a47cffdc1307c7c7cb6c.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_PASSWORD",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "playwright-report/data/ceb9a15eb965dc2930f49db6cfe679580e35a4e8.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-API-key-chromium/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/account-shows-the-plan-chromium/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_PASSWORD",
+        "count": 1
+      },
+      {
+        "file": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
+        "entry": "1-trace.trace",
+        "secret": "DEMO_API_KEY",
+        "count": 1
+      }
+    ]
+  },
+  "env": {
+    "exitCode": 0,
+    "byType": {
+      "storageState": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "htmlReport": {
+        "files": 24,
+        "images": 15,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "other": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "har": {
+        "files": 1,
+        "images": 0,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      },
+      "trace": {
+        "files": 4,
+        "images": 15,
+        "DEMO_PASSWORD": 0,
+        "DEMO_SESSION": 0,
+        "DEMO_API_TOKEN": 0,
+        "DEMO_API_KEY": 0
+      }
+    },
+    "where": []
+  }
+}
