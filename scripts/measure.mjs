@@ -22,7 +22,7 @@ const scrubs = {
   env: ['--env', Object.keys(secrets).join(',')],
 };
 
-rmSync('results', { recursive: true, force: true });
+for (const v of ['default', 'no-snapshots']) rmSync(join('results', v), { recursive: true, force: true });
 rmSync('work', { recursive: true, force: true });
 const summary = {};
 
@@ -45,6 +45,12 @@ for (const variant of ['default', 'no-snapshots']) {
     writeFileSync(join(out, `tracescrub-${name}.txt`), clean(res.out));
     writeFileSync(join(out, `tracescrub-${name}.json`), clean(readFileSync(join(work, `${name}.json`), 'utf8')));
     counts[name] = { exitCode: res.exitCode, ...count(dest, secrets) };
+    if (name === 'patterns') {
+      // tracescrub does not scan images: keep the last frame of the scrubbed API key test as evidence
+      const zip = join(dest, 'test-results/account-shows-the-API-key-chromium/trace.zip');
+      const frames = run('unzip', ['-Z1', zip]).out.split('\n').filter((e) => e.startsWith('screencast/')).sort();
+      if (frames.length) writeFileSync(join(out, 'scrubbed-frame.jpeg'), spawnSync('unzip', ['-p', zip, frames.at(-1)]).stdout);
+    }
 
     opens[name] = walk(dest).filter((p) => p.endsWith('trace.zip')).map((zip) => {
       const actions = (file) => {

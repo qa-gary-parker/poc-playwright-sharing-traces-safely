@@ -56,25 +56,25 @@
         "count": 1
       },
       {
-        "file": "playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip",
+        "file": "playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
         "entry": "test.trace",
         "secret": "DEMO_PASSWORD",
         "count": 2
       },
       {
-        "file": "playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip",
+        "file": "playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
         "entry": "1-trace.trace",
         "secret": "DEMO_PASSWORD",
         "count": 2
       },
       {
-        "file": "playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip",
+        "file": "playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
         "entry": "1-trace.trace",
         "secret": "DEMO_SESSION",
         "count": 1
       },
       {
-        "file": "playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip",
+        "file": "playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
         "entry": "1-trace.trace",
         "secret": "DEMO_API_TOKEN",
         "count": 1
@@ -221,7 +221,7 @@
     },
     "where": [
       {
-        "file": "playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip",
+        "file": "playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
         "entry": "1-trace.trace",
         "secret": "DEMO_PASSWORD",
         "count": 1

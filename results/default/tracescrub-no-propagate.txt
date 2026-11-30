@@ -42,10 +42,10 @@
   test.trace line 20 $.title  password-fill  cor****** (18 chars)
   test.trace line 20 $.params.value  password-fill  cor****** (18 chars)
   1-trace.trace line 24 $.params.value  password-fill  cor****** (18 chars)
-  1-trace.trace line 35 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
-  1-trace.trace line 38 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
-  1-trace.trace line 65 $.result.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.trace line 65 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
+  1-trace.trace line 34 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
+  1-trace.trace line 37 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
+  1-trace.trace line 63 $.result.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.trace line 63 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
   1-trace.network line 3 $.snapshot.response.cookies[0].value  cookie  ses****** (19 chars)
   1-trace.network line 3 $.snapshot.response.headers[5].value  cookie  ses****** (19 chars)
   1-trace.network line 4 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
@@ -59,34 +59,14 @@
   resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json $.accessToken  sensitive-key  tok****** (18 chars)
   resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
 
-./work/default/scrub-no-propagate/playwright-report/data/4a536e4470ab4ec5f824fc16b850a8511d74eb1a.zip
-  1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
-  1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
-  1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
-  1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
-  resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
-
-./work/default/scrub-no-propagate/playwright-report/data/59e8a9d417899dc3f026a47cffdc1307c7c7cb6c.zip
-  1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
-  1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
-  1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
-  1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
-  resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
-
-./work/default/scrub-no-propagate/playwright-report/data/5b712e9219fad17e55cac2678bb4ac488196b13d.zip
+./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip
   test.trace line 20 $.title  password-fill  cor****** (18 chars)
   test.trace line 20 $.params.value  password-fill  cor****** (18 chars)
   1-trace.trace line 24 $.params.value  password-fill  cor****** (18 chars)
-  1-trace.trace line 35 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
-  1-trace.trace line 38 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
-  1-trace.trace line 65 $.result.cookies[0].value  cookie  ses****** (19 chars)
-  1-trace.trace line 65 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
+  1-trace.trace line 34 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
+  1-trace.trace line 37 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
+  1-trace.trace line 63 $.result.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.trace line 63 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
   1-trace.network line 3 $.snapshot.response.cookies[0].value  cookie  ses****** (19 chars)
   1-trace.network line 3 $.snapshot.response.headers[5].value  cookie  ses****** (19 chars)
   1-trace.network line 4 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
@@ -100,7 +80,27 @@
   resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json $.accessToken  sensitive-key  tok****** (18 chars)
   resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
 
-./work/default/scrub-no-propagate/playwright-report/data/ceb9a15eb965dc2930f49db6cfe679580e35a4e8.zip
+./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip
+  1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+  1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+  1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+  1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
+  resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
+
+./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip
+  1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+  1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+  1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+  1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+  1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
+  resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
+
+./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip
   1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
   1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
   1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
@@ -118,5 +118,5 @@
   $.origins[0].localStorage[0].value  local-storage  tok****** (18 chars)
 
 Scrubbed 97 secret(s) in 11 of 12 file(s). (cookie: 61, sensitive-key: 15, authorization: 9, password-fill: 7, password-input: 4, local-storage: 1)
-Note: 30 image/media entries were not scanned (screenshots and screencast frames are not redacted yet).
+Note: 26 image/media entries were not scanned (screenshots and screencast frames are not redacted yet).
 Output: ./work/default/scrub-no-propagate

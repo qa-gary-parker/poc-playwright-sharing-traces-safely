@@ -20,7 +20,7 @@ With `trace: 'on'`:
 - The HTML report holds the same 4 traces under `data/`, plus the step title `Fill "..."` in `index.html`.
 - `tracescrub scrub` with no options removed every text copy in all 4 artifact types (107 findings). Adding `--env` with the 4 variable names removed the same copies.
 - With `--no-propagate`, the `fill("...")` log line (1 password) and the API key in the DOM snapshots (4) stayed in the traces. Propagation finds a value by its structure (a typed password, a JSON key named `apiKey`) and then removes it everywhere else.
-- `tracescrub` does not scan images. A run has 15 or 16 screencast frames (the number changes with timing). After scrubbing, a frame of the account page still shows the API key.
+- `tracescrub` does not scan images. The measured run had 13 screencast frames; the count changes between runs. After scrubbing, the last frame of the API key test still shows the key: `results/default/scrubbed-frame.jpeg`.
 - All 4 scrubbed traces open with `npx playwright trace open` and show the same action count as the raw trace.
 
 With `trace: { mode: 'on', snapshots: false, screenshots: false }`:
@@ -62,12 +62,12 @@ npx tracescrub scrub playwright-report --in-place --env TEST_PASSWORD,API_TOKEN
 - `tests/auth.setup.ts`: signs in and saves `playwright/.auth/user.json`. `tests/account.spec.ts`: 3 tests; one records `account.har`.
 - `scripts/count.mjs`: counts each secret in a folder of artifacts.
 - `scripts/measure.mjs`: runs the suite with each trace config, copies the artifacts to `work/` (git-ignored), scrubs them 3 ways (`tracescrub scrub` with no options, with `--no-propagate`, with `--env`), counts again, opens each scrubbed trace, and writes `results/`.
-- `results/<config>/`: `counts.json` (every copy, by file and zip entry), `tracescrub-*.txt` and `.json` (tool output), `trace-open.json`, `test.txt`. `results/summary.md`, `results/env.json`.
+- `results/<config>/`: `counts.json` (every copy, by file and zip entry), `tracescrub-*.txt` and `.json` (tool output), `trace-open.json`, `test.txt`; `results/default/scrubbed-frame.jpeg`. `results/summary.md`, `results/env.json`.
 
 ## Method
 
 - Tools: Playwright 1.65.1 (Chromium), pw-tracescrub 0.1.1, Node v24.14.1, macOS (Darwin 24.6.0, arm64), as recorded in `results/env.json`.
-- `workers: 1`, no retries. The measure ran twice; all text counts matched, the frame count did not.
+- `workers: 1`, no retries. The measure ran 3 times; all text counts matched, the frame count did not.
 
 ## Run it again
 

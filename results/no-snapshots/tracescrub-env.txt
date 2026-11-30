@@ -16,7 +16,7 @@
   1-trace.trace line 46 $.result.cookies[0].value  cookie  ses****** (19 chars)
   1-trace.trace line 46 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
 
-./work/no-snapshots/scrub-env/playwright-report/data/19af0d0160e46edfbc1e5f06fbe400b397bddfce.zip
+./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip
   test.trace line 20 $.title  password-fill  cor****** (18 chars)
   test.trace line 20 $.params.value  password-fill  cor****** (18 chars)
   1-trace.trace line 16 $.params.value  password-fill  cor****** (18 chars)
