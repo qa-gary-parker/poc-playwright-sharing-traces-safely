@@ -77,3 +77,12 @@ npx playwright install chromium
 npm test            # the suite
 npm run measure     # rewrites results/
 ```
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Sharing Playwright Traces Safely: One Sign-in, 7 Copies of the Password](https://garyparker.dev/blog/sharing-playwright-traces-safely)
+- Video: [youtu.be/WKI4JINo8Lo](https://youtu.be/WKI4JINo8Lo)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
