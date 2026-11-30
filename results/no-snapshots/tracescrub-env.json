@@ -118,42 +118,42 @@
       "preview": "tok****** (18 chars)"
     },
     {
-      "file": "./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
+      "file": "./work/no-snapshots/scrub-env/playwright-report/data/671e7904835aac0a6a0be924372c8fcae0740a61.zip",
       "entry": "test.trace",
       "location": "line 20 $.title",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
+      "file": "./work/no-snapshots/scrub-env/playwright-report/data/671e7904835aac0a6a0be924372c8fcae0740a61.zip",
       "entry": "test.trace",
       "location": "line 20 $.params.value",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
+      "file": "./work/no-snapshots/scrub-env/playwright-report/data/671e7904835aac0a6a0be924372c8fcae0740a61.zip",
       "entry": "1-trace.trace",
       "location": "line 16 $.params.value",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
+      "file": "./work/no-snapshots/scrub-env/playwright-report/data/671e7904835aac0a6a0be924372c8fcae0740a61.zip",
       "entry": "1-trace.trace",
       "location": "line 19 $.message",
       "rule": "env:DEMO_PASSWORD",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
+      "file": "./work/no-snapshots/scrub-env/playwright-report/data/671e7904835aac0a6a0be924372c8fcae0740a61.zip",
       "entry": "1-trace.trace",
       "location": "line 46 $.result.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/no-snapshots/scrub-env/playwright-report/data/4a1375b49cebf9d955e7a9fed38d8fd8b877df05.zip",
+      "file": "./work/no-snapshots/scrub-env/playwright-report/data/671e7904835aac0a6a0be924372c8fcae0740a61.zip",
       "entry": "1-trace.trace",
       "location": "line 46 $.result.origins[0].localStorage[0].value",
       "rule": "sensitive-key",

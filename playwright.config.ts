@@ -4,7 +4,7 @@ import { secrets } from './demo-secrets.mjs';
 const port = Number(process.env.PORT ?? 4174);
 for (const [name, value] of Object.entries(secrets)) process.env[name] ??= value;
 
-// TRACE_VARIANT=no-snapshots keeps the action log and network, without DOM snapshots or screenshots
+// TRACE_VARIANT=no-snapshots keeps the action log, without DOM snapshots, screenshots or the network log
 const trace = process.env.TRACE_VARIANT === 'no-snapshots'
   ? { mode: 'on' as const, snapshots: false, screenshots: false }
   : 'on';

@@ -56,7 +56,11 @@ for (const variant of ['default', 'no-snapshots']) {
       const actions = (file) => {
         const open = run('npx', ['playwright', 'trace', 'open', file]);
         run('npx', ['playwright', 'trace', 'close']);
-        return { exitCode: open.exitCode, actions: Number(open.out.match(/Actions:\s+(\d+)/)?.[1]) };
+        return {
+          exitCode: open.exitCode,
+          actions: Number(open.out.match(/Actions:\s+(\d+)/)?.[1]),
+          requests: Number(open.out.match(/Network:\s+(\d+) requests/)?.[1]),
+        };
       };
       const rel = zip.slice(dest.length + 1);
       return { trace: rel, scrubbed: actions(zip), raw: actions(join(repo, work, 'raw', rel)) };

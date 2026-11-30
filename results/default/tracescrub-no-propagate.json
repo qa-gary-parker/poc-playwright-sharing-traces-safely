@@ -4,10 +4,10 @@
   "summary": {
     "files": 12,
     "filesWithFindings": 11,
-    "findings": 97,
+    "findings": 95,
     "byRule": {
       "cookie": 61,
-      "sensitive-key": 15,
+      "sensitive-key": 13,
       "authorization": 9,
       "password-fill": 7,
       "password-input": 4,
@@ -15,7 +15,7 @@
     },
     "filesWritten": 11,
     "unscanned": 0,
-    "media": 26,
+    "media": 36,
     "filesNotCopied": 0
   },
   "findings": [
@@ -260,35 +260,35 @@
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "entry": "1-trace.trace",
-      "location": "line 24 $.params.value",
+      "location": "line 25 $.params.value",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "entry": "1-trace.trace",
-      "location": "line 34 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
+      "location": "line 36 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
       "rule": "password-input",
       "preview": "cor****** (18 chars)"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "entry": "1-trace.trace",
-      "location": "line 37 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
+      "location": "line 39 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
       "rule": "password-input",
       "preview": "cor****** (18 chars)"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "entry": "1-trace.trace",
-      "location": "line 63 $.result.cookies[0].value",
+      "location": "line 66 $.result.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "entry": "1-trace.trace",
-      "location": "line 63 $.result.origins[0].localStorage[0].value",
+      "location": "line 66 $.result.origins[0].localStorage[0].value",
       "rule": "sensitive-key",
       "preview": "tok****** (18 chars)"
     },
@@ -364,314 +364,300 @@
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json",
-      "location": "$.accessToken",
-      "rule": "sensitive-key",
-      "preview": "tok****** (18 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
       "location": "$.apiKey",
       "rule": "sensitive-key",
       "preview": "pk_****** (22 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 1 $.snapshot.request.cookies[0].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 1 $.snapshot.request.headers[4].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 2 $.snapshot.request.cookies[0].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 2 $.snapshot.request.headers[4].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 3 $.snapshot.request.cookies[0].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 3 $.snapshot.request.headers[4].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "1-trace.network",
+      "location": "line 3 $.snapshot.request.headers[11].value",
+      "rule": "authorization",
+      "preview": "tok****** (18 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+      "location": "$.apiKey",
+      "rule": "sensitive-key",
+      "preview": "pk_****** (22 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 1 $.snapshot.request.cookies[0].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 1 $.snapshot.request.headers[4].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 2 $.snapshot.request.cookies[0].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 2 $.snapshot.request.headers[4].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 3 $.snapshot.request.cookies[0].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 3 $.snapshot.request.headers[4].value",
+      "rule": "cookie",
+      "preview": "ses****** (19 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "1-trace.network",
+      "location": "line 3 $.snapshot.request.headers[11].value",
+      "rule": "authorization",
+      "preview": "tok****** (18 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
+      "location": "$.apiKey",
+      "rule": "sensitive-key",
+      "preview": "pk_****** (22 chars)"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "test.trace",
       "location": "line 20 $.title",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "test.trace",
       "location": "line 20 $.params.value",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.trace",
-      "location": "line 24 $.params.value",
+      "location": "line 25 $.params.value",
       "rule": "password-fill",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.trace",
-      "location": "line 34 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
+      "location": "line 36 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
       "rule": "password-input",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.trace",
-      "location": "line 37 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
+      "location": "line 39 $.snapshot.html[4][3][5][5][3][1].__playwright_value_",
       "rule": "password-input",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.trace",
-      "location": "line 63 $.result.cookies[0].value",
+      "location": "line 66 $.result.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.trace",
-      "location": "line 63 $.result.origins[0].localStorage[0].value",
+      "location": "line 66 $.result.origins[0].localStorage[0].value",
       "rule": "sensitive-key",
       "preview": "tok****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 3 $.snapshot.response.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 3 $.snapshot.response.headers[5].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 4 $.snapshot.request.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 4 $.snapshot.request.headers[4].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 5 $.snapshot.request.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 5 $.snapshot.request.headers[4].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 6 $.snapshot.request.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 6 $.snapshot.request.headers[4].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "1-trace.network",
       "location": "line 6 $.snapshot.request.headers[11].value",
       "rule": "authorization",
       "preview": "tok****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "resources/6afa0923212017e2040eb6c7c6baadfb4f738f5d.json",
       "location": "$.password",
       "rule": "sensitive-key",
       "preview": "cor****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json",
-      "location": "$.accessToken",
-      "rule": "sensitive-key",
-      "preview": "tok****** (18 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
       "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
       "location": "$.apiKey",
       "rule": "sensitive-key",
       "preview": "pk_****** (22 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 1 $.snapshot.request.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 1 $.snapshot.request.headers[4].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 2 $.snapshot.request.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 2 $.snapshot.request.headers[4].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 3 $.snapshot.request.cookies[0].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 3 $.snapshot.request.headers[4].value",
       "rule": "cookie",
       "preview": "ses****** (19 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "1-trace.network",
       "location": "line 3 $.snapshot.request.headers[11].value",
       "rule": "authorization",
       "preview": "tok****** (18 chars)"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
-      "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
-      "location": "$.apiKey",
-      "rule": "sensitive-key",
-      "preview": "pk_****** (22 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 1 $.snapshot.request.cookies[0].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 1 $.snapshot.request.headers[4].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 2 $.snapshot.request.cookies[0].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 2 $.snapshot.request.headers[4].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 3 $.snapshot.request.cookies[0].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 3 $.snapshot.request.headers[4].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "1-trace.network",
-      "location": "line 3 $.snapshot.request.headers[11].value",
-      "rule": "authorization",
-      "preview": "tok****** (18 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
-      "location": "$.apiKey",
-      "rule": "sensitive-key",
-      "preview": "pk_****** (22 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 1 $.snapshot.request.cookies[0].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 1 $.snapshot.request.headers[4].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 2 $.snapshot.request.cookies[0].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 2 $.snapshot.request.headers[4].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 3 $.snapshot.request.cookies[0].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 3 $.snapshot.request.headers[4].value",
-      "rule": "cookie",
-      "preview": "ses****** (19 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "1-trace.network",
-      "location": "line 3 $.snapshot.request.headers[11].value",
-      "rule": "authorization",
-      "preview": "tok****** (18 chars)"
-    },
-    {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
       "entry": "resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json",
       "location": "$.apiKey",
       "rule": "sensitive-key",
@@ -702,157 +688,217 @@
   "skipped": [
     {
       "file": "./work/default/scrub-no-propagate/test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
-      "entry": "screencast/page@fbb58f24943ed8e80523cb0d11d2c89e-1796040113653.jpeg",
+      "entry": "screencast/page@11665e823f2d0b809c142a28245fae2a-1796041231938.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
-      "entry": "screencast/page@fbb58f24943ed8e80523cb0d11d2c89e-1796040113669.jpeg",
+      "entry": "screencast/page@11665e823f2d0b809c142a28245fae2a-1796041231942.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/account-shows-the-API-key-chromium/trace.zip",
-      "entry": "screencast/page@8fc3abf90af9ea219186ac8c5afb7ad4-1796040113555.jpeg",
+      "entry": "screencast/page@d2fac1adc061c126b2f706c9e3580b6d-1796041231788.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/account-shows-the-API-key-chromium/trace.zip",
-      "entry": "screencast/page@8fc3abf90af9ea219186ac8c5afb7ad4-1796040113562.jpeg",
+      "entry": "screencast/page@d2fac1adc061c126b2f706c9e3580b6d-1796041231806.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/test-results/account-shows-the-API-key-chromium/trace.zip",
+      "entry": "screencast/page@d2fac1adc061c126b2f706c9e3580b6d-1796041231813.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/account-shows-the-plan-chromium/trace.zip",
-      "entry": "screencast/page@561a84d419964c6db120add55e9b584e-1796040113434.jpeg",
+      "entry": "screencast/page@b27e3a422d9f53df4326aee43e70f5e2-1796041231639.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/account-shows-the-plan-chromium/trace.zip",
-      "entry": "screencast/page@561a84d419964c6db120add55e9b584e-1796040113445.jpeg",
+      "entry": "screencast/page@b27e3a422d9f53df4326aee43e70f5e2-1796041231656.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/test-results/account-shows-the-plan-chromium/trace.zip",
+      "entry": "screencast/page@b27e3a422d9f53df4326aee43e70f5e2-1796041231662.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112845.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230667.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112879.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230679.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112911.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230729.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112938.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230772.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112944.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230792.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112994.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230891.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
       "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040113013.jpeg",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230907.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112845.jpeg",
+      "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230951.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112879.jpeg",
+      "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230980.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112911.jpeg",
+      "file": "./work/default/scrub-no-propagate/test-results/auth.setup.ts-sign-in-setup/trace.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230984.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112938.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "screencast/page@b27e3a422d9f53df4326aee43e70f5e2-1796041231639.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112944.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "screencast/page@b27e3a422d9f53df4326aee43e70f5e2-1796041231656.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040112994.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/603768d3d69bbb9dc596645c24ea39d7bb25b96e.zip",
+      "entry": "screencast/page@b27e3a422d9f53df4326aee43e70f5e2-1796041231662.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/0f89d74a9487bdb6e5bb485d44c0e5b2eff58e2b.zip",
-      "entry": "screencast/page@dc617f58ab46a88029903c8ca8cfb977-1796040113013.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "screencast/page@d2fac1adc061c126b2f706c9e3580b6d-1796041231788.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
-      "entry": "screencast/page@561a84d419964c6db120add55e9b584e-1796040113434.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "screencast/page@d2fac1adc061c126b2f706c9e3580b6d-1796041231806.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/15c4912a42ca2b1d9bc80c8fa56a869fe1be02ef.zip",
-      "entry": "screencast/page@561a84d419964c6db120add55e9b584e-1796040113445.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/6d595fa73f84ffadb7136ef4aa79e455aaa71264.zip",
+      "entry": "screencast/page@d2fac1adc061c126b2f706c9e3580b6d-1796041231813.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "screencast/page@8fc3abf90af9ea219186ac8c5afb7ad4-1796040113555.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230667.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/383974102d204bdb90e9919ae1ffb71e2188e693.zip",
-      "entry": "screencast/page@8fc3abf90af9ea219186ac8c5afb7ad4-1796040113562.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230679.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "screencast/page@fbb58f24943ed8e80523cb0d11d2c89e-1796040113653.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230729.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     },
     {
-      "file": "./work/default/scrub-no-propagate/playwright-report/data/9250f14567221cf47b7f124898c61b5eb8da747a.zip",
-      "entry": "screencast/page@fbb58f24943ed8e80523cb0d11d2c89e-1796040113669.jpeg",
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230772.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230792.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230891.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230907.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230951.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230980.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/8289b50f5562d7627b7ebdd7cc1ff14c0398298a.zip",
+      "entry": "screencast/page@2c7954f19ba8e39b8404ab8bc464b442-1796041230984.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
+      "entry": "screencast/page@11665e823f2d0b809c142a28245fae2a-1796041231938.jpeg",
+      "reason": "image or media (not scanned yet)",
+      "kind": "media"
+    },
+    {
+      "file": "./work/default/scrub-no-propagate/playwright-report/data/a32489b423cc6432b681a53b6c4c4325d4299bb1.zip",
+      "entry": "screencast/page@11665e823f2d0b809c142a28245fae2a-1796041231942.jpeg",
       "reason": "image or media (not scanned yet)",
       "kind": "media"
     }

@@ -4,44 +4,52 @@
       "trace": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 10
+        "actions": 10,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 10
+        "actions": 10,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/account-shows-the-API-key-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 14
+        "actions": 14,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 14
+        "actions": 14,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/account-shows-the-plan-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 16
+        "actions": 16,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 16
+        "actions": 16,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 19
+        "actions": 19,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 19
+        "actions": 19,
+        "requests": 0
       }
     }
   ],
@@ -50,44 +58,52 @@
       "trace": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 10
+        "actions": 10,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 10
+        "actions": 10,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/account-shows-the-API-key-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 14
+        "actions": 14,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 14
+        "actions": 14,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/account-shows-the-plan-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 16
+        "actions": 16,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 16
+        "actions": 16,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 19
+        "actions": 19,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 19
+        "actions": 19,
+        "requests": 0
       }
     }
   ],
@@ -96,44 +112,52 @@
       "trace": "test-results/account-loads-the-account-page-with-a-HAR-recording-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 10
+        "actions": 10,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 10
+        "actions": 10,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/account-shows-the-API-key-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 14
+        "actions": 14,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 14
+        "actions": 14,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/account-shows-the-plan-chromium/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 16
+        "actions": 16,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 16
+        "actions": 16,
+        "requests": 0
       }
     },
     {
       "trace": "test-results/auth.setup.ts-sign-in-setup/trace.zip",
       "scrubbed": {
         "exitCode": 0,
-        "actions": 19
+        "actions": 19,
+        "requests": 0
       },
       "raw": {
         "exitCode": 0,
-        "actions": 19
+        "actions": 19,
+        "requests": 0
       }
     }
   ]
