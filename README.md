@@ -53,7 +53,7 @@ npx tracescrub check test-results playwright-report          # exit 1 if it find
 npx tracescrub scrub playwright-report --in-place --env TEST_PASSWORD,API_TOKEN
 ```
 
-[`.github/workflows/playwright.yml`](.github/workflows/playwright.yml) runs the suite, scrubs `playwright-report/` in place, runs `tracescrub check` (exit 0 only when clean), and only then uploads the report. It never uploads `playwright/.auth/`.
+[`.github/workflows/playwright.yml`](.github/workflows/playwright.yml) runs the suite, scrubs `playwright-report/` in place, runs `tracescrub check` (exit 0 only when clean), and only then uploads the report. It never uploads `playwright/.auth/`. `results/ci/main.txt` is the job log of the first run on `main`: the scrub removed 49 findings from the report, `check` found none, and the upload ran.
 
 ## Files
 

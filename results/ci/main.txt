@@ -1,0 +1,119 @@
+Run npx playwright test	﻿2026-11-30T11:59:22.0778658Z ##[group]Run npx playwright test
+Run npx playwright test	2026-11-30T11:59:22.0779060Z npx playwright test
+Run npx playwright test	2026-11-30T11:59:22.0814327Z shell: /usr/bin/bash -e {0}
+Run npx playwright test	2026-11-30T11:59:22.0814547Z env:
+Run npx playwright test	2026-11-30T11:59:22.0814731Z   DEMO_PASSWORD: correct-horse-7319
+Run npx playwright test	2026-11-30T11:59:22.0814976Z   DEMO_SESSION: sess_4f9c2a71d8e0b6
+Run npx playwright test	2026-11-30T11:59:22.0815187Z   DEMO_API_TOKEN: tok_8d1e5b2c9a7f43
+Run npx playwright test	2026-11-30T11:59:22.0815399Z   DEMO_API_KEY: pk_demo_3b7e91c4a2d8f0
+Run npx playwright test	2026-11-30T11:59:22.0815598Z ##[endgroup]
+Run npx playwright test	2026-11-30T11:59:23.2648931Z 
+Run npx playwright test	2026-11-30T11:59:23.2649560Z Running 4 tests using 1 worker
+Run npx playwright test	2026-11-30T11:59:23.2651905Z 
+Run npx playwright test	2026-11-30T11:59:24.3562293Z   ✓  1 [setup] › tests/auth.setup.ts:3:1 › sign in (388ms)
+Run npx playwright test	2026-11-30T11:59:25.2166915Z   ✓  2 [chromium] › tests/account.spec.ts:3:1 › shows the plan (380ms)
+Run npx playwright test	2026-11-30T11:59:25.5089719Z   ✓  3 [chromium] › tests/account.spec.ts:8:1 › shows the API key (238ms)
+Run npx playwright test	2026-11-30T11:59:25.7533497Z   ✓  4 [chromium] › tests/account.spec.ts:13:1 › loads the account page with a HAR recording (226ms)
+Run npx playwright test	2026-11-30T11:59:25.7965546Z 
+Run npx playwright test	2026-11-30T11:59:25.7966194Z   4 passed (2.7s)
+Scrub secrets from the report	﻿2026-11-30T11:59:25.8455484Z ##[group]Run npx tracescrub scrub playwright-report --in-place --env DEMO_PASSWORD,DEMO_SESSION,DEMO_API_TOKEN,DEMO_API_KEY
+Scrub secrets from the report	2026-11-30T11:59:25.8456391Z npx tracescrub scrub playwright-report --in-place --env DEMO_PASSWORD,DEMO_SESSION,DEMO_API_TOKEN,DEMO_API_KEY
+Scrub secrets from the report	2026-11-30T11:59:25.8456983Z npx tracescrub check playwright-report --env DEMO_PASSWORD,DEMO_SESSION,DEMO_API_TOKEN,DEMO_API_KEY
+Scrub secrets from the report	2026-11-30T11:59:25.8487405Z shell: /usr/bin/bash -e {0}
+Scrub secrets from the report	2026-11-30T11:59:25.8487631Z env:
+Scrub secrets from the report	2026-11-30T11:59:25.8487806Z   DEMO_PASSWORD: correct-horse-7319
+Scrub secrets from the report	2026-11-30T11:59:25.8488036Z   DEMO_SESSION: sess_4f9c2a71d8e0b6
+Scrub secrets from the report	2026-11-30T11:59:25.8488248Z   DEMO_API_TOKEN: tok_8d1e5b2c9a7f43
+Scrub secrets from the report	2026-11-30T11:59:25.8488466Z   DEMO_API_KEY: pk_demo_3b7e91c4a2d8f0
+Scrub secrets from the report	2026-11-30T11:59:25.8488672Z ##[endgroup]
+Scrub secrets from the report	2026-11-30T11:59:26.3004858Z playwright-report/data/421b4337cafef11dea6aba07f752192885b67149.zip
+Scrub secrets from the report	2026-11-30T11:59:26.3005908Z   test.trace line 20 $.title  password-fill  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3006976Z   test.trace line 20 $.params.value  password-fill  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3007788Z   1-trace.trace line 23 $.params.value  password-fill  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3008591Z   1-trace.trace line 27 $.message  env:DEMO_PASSWORD  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3009527Z   1-trace.trace line 33 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3010793Z   1-trace.trace line 36 $.snapshot.html[4][3][5][5][3][1].__playwright_value_  password-input  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3011803Z   1-trace.trace line 62 $.snapshot.html[4][3][7][5][3][2]  env:DEMO_API_KEY  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3012679Z   1-trace.trace line 65 $.result.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3013633Z   1-trace.trace line 65 $.result.origins[0].localStorage[0].value  sensitive-key  tok****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3014677Z   1-trace.network line 3 $.snapshot.response.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3015643Z   1-trace.network line 3 $.snapshot.response.headers[5].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3016574Z   1-trace.network line 4 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3017529Z   1-trace.network line 4 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3018491Z   1-trace.network line 5 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3019514Z   1-trace.network line 5 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3020669Z   1-trace.network line 6 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3021649Z   1-trace.network line 6 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3022610Z   1-trace.network line 6 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3023744Z   resources/6afa0923212017e2040eb6c7c6baadfb4f738f5d.json $.password  sensitive-key  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3024985Z   resources/84fbfa2b1f27c2bfe91b432365bc94fd532f85a2.json $.accessToken  sensitive-key  tok****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3026241Z   resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3026922Z 
+Scrub secrets from the report	2026-11-30T11:59:26.3027452Z playwright-report/data/8c49ec4692a2a92517445791ec838f2dcfa211cc.zip
+Scrub secrets from the report	2026-11-30T11:59:26.3028376Z   1-trace.trace line 9 $.snapshot.html[4][3][7][5][3][2]  env:DEMO_API_KEY  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3029360Z   1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3030451Z   1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3031429Z   1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3032761Z   1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3033950Z   1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3034903Z   1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3035935Z   1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3037063Z   resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3037766Z 
+Scrub secrets from the report	2026-11-30T11:59:26.3038250Z playwright-report/data/9ee79233b4034d1de5c5b397380c56c424ad2714.zip
+Scrub secrets from the report	2026-11-30T11:59:26.3041045Z   1-trace.trace line 12 $.snapshot.html[4][3][7][5][3][2]  env:DEMO_API_KEY  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3042130Z   1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3043087Z   1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3044088Z   1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3046625Z   1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3047609Z   1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3048480Z   1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3049345Z   1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3050466Z   resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3051126Z 
+Scrub secrets from the report	2026-11-30T11:59:26.3051548Z playwright-report/data/a84a29b83a2829fd4a945d1b71be43c95d68ed9b.zip
+Scrub secrets from the report	2026-11-30T11:59:26.3052701Z   1-trace.trace line 12 $.snapshot.html[4][3][7][5][3][2]  env:DEMO_API_KEY  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3053437Z   1-trace.network line 1 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3054117Z   1-trace.network line 1 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3054814Z   1-trace.network line 2 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3055548Z   1-trace.network line 2 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3056297Z   1-trace.network line 3 $.snapshot.request.cookies[0].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3057044Z   1-trace.network line 3 $.snapshot.request.headers[4].value  cookie  ses****** (19 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3057818Z   1-trace.network line 3 $.snapshot.request.headers[11].value  authorization  tok****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3058704Z   resources/adeadd0c6ac4e93e4d2544c892ce4ddfb44a048e.json $.apiKey  sensitive-key  pk_****** (22 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3059211Z 
+Scrub secrets from the report	2026-11-30T11:59:26.3059372Z playwright-report/index.html
+Scrub secrets from the report	2026-11-30T11:59:26.3070396Z   <embedded report>!17e3fe6f4d9d8bd79c6b.json $.tests[0].results[0].steps[3].title  password-fill  cor****** (18 chars)
+Scrub secrets from the report	2026-11-30T11:59:26.3070988Z 
+Scrub secrets from the report	2026-11-30T11:59:26.3071829Z Scrubbed 49 secret(s) in 5 of 5 file(s). (cookie: 27, sensitive-key: 7, password-fill: 4, env:DEMO_API_KEY: 4, authorization: 4, password-input: 2, env:DEMO_PASSWORD: 1)
+Scrub secrets from the report	2026-11-30T11:59:26.3073002Z Note: 15 image/media entries were not scanned (screenshots and screencast frames are not redacted yet).
+Scrub secrets from the report	2026-11-30T11:59:26.6862717Z No secrets found in 5 file(s).
+Scrub secrets from the report	2026-11-30T11:59:26.6863820Z Note: 15 image/media entries were not scanned (screenshots and screencast frames are not redacted yet).
+Run actions/upload-artifact@v7	﻿2026-11-30T11:59:26.7127651Z ##[group]Run actions/upload-artifact@v7
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7128042Z with:
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7128305Z   name: playwright-report
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7128617Z   path: playwright-report/
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7128915Z   retention-days: 7
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7129184Z   if-no-files-found: warn
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7129765Z   compression-level: 6
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7130376Z   overwrite: false
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7130676Z   include-hidden-files: false
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7130979Z   archive: true
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7131221Z env:
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7131475Z   DEMO_PASSWORD: correct-horse-7319
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7131810Z   DEMO_SESSION: sess_4f9c2a71d8e0b6
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7132128Z   DEMO_API_TOKEN: tok_8d1e5b2c9a7f43
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7132465Z   DEMO_API_KEY: pk_demo_3b7e91c4a2d8f0
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.7132790Z ##[endgroup]
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.8792099Z With the provided path, there will be 24 files uploaded
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.8793410Z Artifact name is valid!
+Run actions/upload-artifact@v7	2026-11-30T11:59:26.8794050Z Root directory input is valid!
+Run actions/upload-artifact@v7	2026-11-30T11:59:27.2867962Z Uploading artifact: playwright-report.zip
+Run actions/upload-artifact@v7	2026-11-30T11:59:27.2900173Z Beginning upload of artifact content to blob storage
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.0436116Z Uploaded bytes 739654
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.1204318Z Finished uploading artifact content to blob storage!
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.1207156Z SHA256 digest of uploaded artifact is 809e6827684aa175e43234405c4e8e9bc06e176fc0201e0117fca7cef0759fdb
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.1207994Z Finalizing artifact upload
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.6606146Z Artifact playwright-report successfully finalized. Artifact ID 15376285010
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.6607348Z Artifact playwright-report has been successfully uploaded! Final size is 739654 bytes. Artifact ID is 15376285010
+Run actions/upload-artifact@v7	2026-11-30T11:59:28.6610313Z Artifact download URL: https://github.com/qa-gary-parker/poc-playwright-sharing-traces-safely/actions/runs/46414211237/artifacts/15376285010
